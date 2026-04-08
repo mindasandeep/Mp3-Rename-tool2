@@ -1,0 +1,173 @@
+🎵 MP3 RENAMER - Windows EXE संस्करण
+================================================
+
+✅ सफलतापूर्वक तैयार!
+
+📦 मुख्य फाइलें:
+================================================
+
+1️⃣ MAIN EXE (सबसे आसान!)
+   📍 dist\MP3 Renamer.exe (10.28 MB)
+   
+   यह एक standalone executable है - कोई installation नहीं चाहिए!
+   बस डबल-क्लिक करें और चलाएं।
+
+2️⃣ Batch Launchers
+   📍 Launch GUI.bat
+      - GUI को directly खोलता है
+   
+   📍 SETUP_GUIDE.bat
+      - सभी options दिखाता है
+
+3️⃣ Python Scripts (Advanced)
+   📍 mp3_renamer.py
+      - Command-line version
+   
+   📍 mp3_renamer_gui.py
+      - Python GUI version
+
+4️⃣ Documentation
+   📍 README.md - विस्तृत गाइड
+   📍 requirements.txt - Dependencies
+
+================================================
+
+🚀 कैसे चलाएं:
+================================================
+
+विधि 1: EXE को डबल-क्लिक करें (सबसे आसान)
+   ↳ dist\MP3 Renamer.exe
+
+विधि 2: Batch file से
+   ↳ Launch GUI.bat (को डबल-क्लिक करें)
+
+विधि 3: Command Line (PowerShell)
+   ↳ .\dist\"MP3 Renamer.exe"
+
+================================================
+
+📋 GUI कैसे काम करता है:
+================================================
+
+Step 1: GUI खोलें
+   ↓
+Step 2: 📁 फोल्डर चुनें जिसमें MP3 फाइलें हैं
+   ↓
+Step 3: ⚙️ विकल्प सेट करें:
+   • Dry Run (पहले देखें, बदलें नहीं)
+   • विस्तृत जानकारी (optional)
+   ↓
+Step 4: ✅ "शुरू करें" बटन दबाएं
+   ↓
+Step 5: 📋 लॉग में सभी कार्य देखें
+
+================================================
+
+💡 विशेषताएं:
+================================================
+
+✔️ सभी Audio Formats:
+   • MP3 (.mp3)
+   • FLAC (.flac)
+   • OGG (.ogg)
+   • WAV (.wav)
+   • MP4 Audio (.m4a)
+
+✔️ Metadata Operations:
+   • Title से नाम निकालता है
+   • Invalid characters हटाता है
+   • Duplicate नामों को handle करता है
+
+✔️ Safety Features:
+   • Dry-run mode (सुरक्षित)
+   • Error handling
+   • File collision detection
+
+✔️ Language Support:
+   • हिंदी (Hindi)
+   • अंग्रेजी (English)
+   • सभी Unicode characters
+
+================================================
+
+⚠️ महत्वपूर्ण नोट्स:
+================================================
+
+1. पहली बार Dry-Run करें (सुरक्षा के लिए):
+   ✓ Dry Run checkbox को check करें
+   ✓ देखें कि क्या होगा
+   ✓ फिर real operation के लिए uncheck करें
+
+2. Metadata जरूरी है:
+   अगर फाइल में 'Title' metadata नहीं है,
+   तो वह फाइल नहीं बदली जाएगी।
+
+3. Backup लें:
+   इम्पॉर्टेंट फाइलों की पहले backup ले लें।
+
+================================================
+
+🔧 Command Line Usage (Advanced):
+================================================
+
+PowerShell में:
+
+# करंट फोल्डर में सभी फाइलें रीनेम करें
+uv run python mp3_renamer.py
+
+# विशेष फोल्डर के लिए
+uv run python mp3_renamer.py "D:\Music\MyCollection"
+
+# Dry-run mode (पहले देखें)
+uv run python mp3_renamer.py "D:\Music" --dry-run
+
+# Short form
+uv run python mp3_renamer.py "D:\Music" -d
+
+================================================
+
+📞 Troubleshooting:
+================================================
+
+❌ EXE नहीं खुल रहा है?
+   • Check करें कि antivirus block तो नहीं कर रहा
+   • "Launch GUI.bat" को try करें
+   • PowerShell से directly run करें
+
+❌ कोई फाइलें रीनेम नहीं हो रहीं?
+   • Check करें कि metadata में title है या नहीं
+   • MediaInfo या Tag Editor से verify करें
+   • Dry-run mode में देखें क्या हो रहा है
+
+❌ Python Version से सिर्फ EXE काम नहीं कर रहा?
+   • Requirements install करें:
+     pip install -r requirements.txt
+   • फिर python scripts को directly run करें
+
+================================================
+
+📊 File Information:
+================================================
+
+MP3 Renamer.exe
+• Size: ~10 MB
+• Type: Standalone executable
+• No dependencies required
+• Works on: Windows 7+ (64-bit)
+
+Build Information:
+• Created with: PyInstaller 6.19.0
+• Python Version: 3.12
+• Mutagen Version: 1.47.0
+
+================================================
+
+✨ आप तैयार हैं! 🎵
+================================================
+
+बस अपने music folder के साथ शुरू करें और
+MP3 Renamer को अपना काम करने दें!
+
+Happy Renaming! 🎶
+
+================================================
